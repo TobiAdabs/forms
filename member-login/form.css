@@ -1,0 +1,68 @@
+* {
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    font-family: Poppins Light;
+}
+
+body {
+    background-image: linear-gradient(to right, #4659D1, #7B56CA, #A451C3, #C251C3);
+}
+
+.df {
+    margin-top: 40px;
+    justify-self: center;
+    display: flex;
+    background-color: white;
+    padding: 20px 130px;
+    border-radius: 20px;
+}
+
+form {
+    padding: 80px;
+    margin-left: 100px;
+}
+
+form h2 {
+    font-family: Poppins Light;
+    font-weight: bolder;
+    text-align: center;
+}
+
+form input[type=email],
+input[type=password] {
+    width: 250px;
+    height: 15px;
+    margin-top: 5px;
+    background-color: rgba(225, 224, 224, 0.64);
+    border-radius: 30px;
+    border: none;
+    padding: 15px;
+}
+
+form input[type=submit] {
+    border-radius: 30px;
+    height: 15px;
+    padding: 15px;
+    border: none;
+    padding-bottom: 28px;
+    background-color: rgba(3, 202, 3, 0.817);
+    width: 280px;
+    font-family: Poppins Medium;
+    color: white;
+}
+
+.df div {
+    padding-top: 120px;
+}
+
+form span {
+    margin-left: 30px;
+    font-size: 12px;
+}
+
+form p {
+    margin-top: 80px;
+    font-size: 12px;
+    margin-left: 70px;
+}

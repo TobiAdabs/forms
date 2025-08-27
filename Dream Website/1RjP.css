@@ -1,0 +1,101 @@
+* {
+    font-family: var(--font-family);
+}
+
+:root {
+    --font:  Twitter Chirp2;
+    --curs: cursive;
+    --ff2: Sd;
+    --font-family: Avenir;
+    --color: rgb(34, 34, 176);
+}
+
+@font-face {
+    font-family: Avenir;
+    src: url(avenir-lt-pro/AvenirLTProBlack.otf);
+}
+
+@font-face {
+    font-family: Sd;
+    src: url(SummerDelight-LVVD3.ttf);
+}
+
+.dream-form {
+    justify-self: center;
+    text-align: center;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+    justify-self: center;
+}
+
+.socials button {
+    background-color: transparent;
+    outline: none;
+    border: 1px solid rgb(48, 48, 48);
+    border-radius: 5px;
+    width: 120px;
+    height: 40px;
+}
+
+.or {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    justify-self: center;
+}
+
+.or span {
+    padding-left: 8px;
+    padding-right: 8px;
+} 
+
+hr {
+    width: 165px;
+    height: 0.5px;
+    background-color: gray;
+    border: none;
+}
+
+.socials button img {
+    margin-top: 5px;
+    width: 20px;
+}
+
+.by h3 {
+    background-image: linear-gradient(to left, rgb(171, 95, 212), rgb(201, 97, 173), rgb(106, 143, 180));
+    background-clip: text;
+    color: transparent;
+    text-transform: lowercase;
+    font-family: var(--curs);
+    margin-top: -19px;
+}
+
+.actual-form input {
+    caret-color: aqua;
+    width: 365px;
+    font-family: Avenir;
+    height: 30px;
+    margin-bottom: 10px;
+    outline: none;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 3px;
+}
+
+.actual-form input:hover {
+    border-color: black;
+}
+
+.actual-form button {
+    margin-top: 6px;
+    width: 369px;
+    background-color: rgba(7, 77, 218, 0.462);
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    color: white;
+    font-size: 13px;
+}

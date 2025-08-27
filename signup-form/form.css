@@ -1,0 +1,64 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-image: linear-gradient(to left, #4e59ab, #3a86ff, #ff006e, #ffb000);
+}
+
+.container {
+    margin-top: 100px;
+    background-color: white;
+    font-family: Poppins Black;
+    width: 300px;
+    justify-self: center;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.input {
+    font-family: Poppins Light;
+    padding: 10px;
+    width: 270px;
+    margin-top: 40px;
+    margin-right: 130px;
+    outline: none;
+    caret-color: deepskyblue;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.container h2 {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.hr {
+    width: 338px;
+    margin-left: -20px;
+}
+
+.log-button {
+    font: 14px Poppins Black;
+    padding: 10px;
+    margin-top: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 300px;
+}
+
+.account {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    text-align: center;
+    font-family: Poppins Bold;
+    font-size: 13px;
+}
+
+.span {
+    color: dodgerblue;
+}

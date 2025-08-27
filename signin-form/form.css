@@ -1,0 +1,59 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+@font-face {
+    font-family: Avenir;
+    src: url(avenir-lt-pro/AvenirLTProLight.otf);
+}
+
+:root {
+    --avenir: Avenir;
+}
+
+body {
+    background-color: aliceblue;
+}
+
+.container {
+    margin-top: 100px;
+    width: 300px;
+    background-color: white;
+    padding: 10px;
+    justify-self: center;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.24);
+}
+
+.svg {
+    margin-left: 90px;
+}
+
+.container input {
+    padding: 6px;
+    margin-top: 18px;
+    margin-left: 45px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.container button {
+    background-color: dodgerblue;
+    padding: 15px;
+    font-family: var(--avenir);
+    margin-left: 80px;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    margin-top: 50px;
+    width: 130px;
+}
+
+.container a {
+    text-decoration: none;
+    font-family: var(--avenir);
+    margin-left: 80px;
+    padding-top: 60px;
+}

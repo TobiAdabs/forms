@@ -1,0 +1,86 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --background-color: dodgerblue;
+    --color: white;
+    --black: Poppins Black;
+    --light: Poppins Light;
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+.container {
+    margin-top: 100px;
+    background-color: var(--color);
+    width: 400px;
+    justify-self: center;
+    border-radius: 5px;
+}
+
+.container h4 {
+    padding: 20px;
+    text-align: center;
+    font-family: var(--black);
+}
+
+.container span {
+    font-family: var(--light);
+    margin-left: 40px;
+}
+
+.inp-lab {
+    margin-top: 25px;
+    margin-left: 25px;
+    font-family: var(--light);
+}
+
+.inp-lab input {
+    border: none;
+    outline: none;
+    width: 300px;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0.14);
+}
+
+.container button {
+    border: none;
+    outline: none;
+    width: 340px;
+    padding: 22px;
+    border-radius: 5px;
+    background-color: var(--background-color);
+    margin-top: 25px;
+    margin-left: 25px;
+    margin-bottom: 20px;
+    font-family: var(--light);
+    color: white;
+}
+
+.log-pass {
+    display: flex;
+    gap: 120px;
+    font-size: 13px;
+    padding: 10px;
+    justify-self: center;
+    margin-left: -40px;
+}
+
+.log-pass a {
+    text-decoration: none;
+    color: black;
+}
+
+.log-pass a:last-child {
+    margin-left: auto;
+    padding-left: 10px;
+}
+
+.log-pass a:first-child {
+    padding-right: 10px;
+}
